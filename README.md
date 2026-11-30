@@ -76,9 +76,18 @@
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tiennguyen2406&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="GitHub Stats" />
+  <!-- Thẻ Stats đã ẩn B- và ẩn các dòng 0 sao/issue -->
+  <img src="https://github-readme-stats.vercel.app/api?username=tiennguyen2406&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&hide=stars,issues" height="150" alt="GitHub Stats" />
   &nbsp;
+  <!-- Thẻ Ngôn ngữ hàng đầu -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiennguyen2406&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
+</div>
+
+<br>
+
+<div align="center">
+  <!-- Thẻ Streak chuỗi commit ngày liên tục (cực kỳ đẹp và chiến) -->
+  <img src="https://streak-stats.demolab.com/?user=tiennguyen2406&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
 </div>
 
 <br>
